@@ -1,0 +1,11 @@
+# Arduino / ESP32 build output
+build/
+*.elf
+*.map
+*.hex
+# Editor
+.vscode/
+.idea/
+.DS_Store
+# Local secrets (keep real Wi-Fi/API keys out of git)
+secrets.h
